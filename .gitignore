@@ -1,0 +1,13 @@
+.DS_Store
+.idea/
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.mobileprovision
+*.p12
+*.p8
+*.key
+.env
+.env.*
+!.env.example

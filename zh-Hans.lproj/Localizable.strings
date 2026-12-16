@@ -1,0 +1,24 @@
+/* 
+  Localizable.strings
+  ScrollWheelTImeKeyboardApp
+*/
+
+"Home" = "主页";
+"About" = "关于";
+"Keyboard Enabled" = "已启用键盘";
+"Keyboard Disabled" = "已禁用键盘";
+"Go to 'Settings' to enable keyboard" = "点击以前往设置启用键盘";
+"Sorry, this software doesn't support your system version for a while." = "很抱歉，本软件暂不支持您的系统版本";
+"Version 1.0" = "版本 1.0";
+"Open Sourse License" = "开放源代码许可";
+"12-Hour Time" = "12小时制";
+"24-Hour Time" = "24小时制";
+"Input" = "输入";
+"Are you using the 12-hour or 24-hour time?" = "您使用的是12/24小时制？";
+"Wheel Time Keyboard" = "滚轮时间键盘";
+"Learn about the notices about using the keyboard." = "了解关于使用键盘的注意事项";
+"Try this keyboard" = "试用这个键盘";
+"1.In the 12-hour mode, you still need to manually select the AM/PM option next to the time input box." = "1.在12小时制模式下，您仍需手动选择时间输入框旁的上午/下午选项。";
+"2.Due to system constraints, you can't switch the keyboard when evokes it in the time input box. You need to switch the keyboard in the text input box first." = "2.由于系统限制，在时间输入框内唤起键盘时无法切换键盘。您需要在文字输入框内提前切换键盘。";
+"Notices" = "注意事项";
+"OK" = "好";
